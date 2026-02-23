@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<title>Ejer5 Pizza</title>
+	<meta charset="utf-8"  />
+	<link rel="stylesheet" href="pizza.css">
+</head>
+<body>
+<form name="FormPizza" action="mailto:telepizza@gmail.com" method="POST" enctype="text/plain">
+
+
+
+<div class="centro"><i>- Pedido de pizza -</i></div>
+
+
+
+<div>
+	<label class="derecha" for="nombre">Nombre</label> 
+	  <input id="nombre" type="text" name="Nombre" value="" size="40" /> 
+</div>
+<div>
+	<label class="derecha" for="direccion">Dirección</label> 
+	<input id="direccion" type="text" name="Direccion" value="" size="40" /> 
+</div>
+<div id="ing">
+	<label  class="centro"for="ingredientes">Ingredientes</label> </br>
+	<input id="ingredientes" type="checkbox" name="Ingredientes" value="Queso" />Queso </br>
+	<input type="checkbox" name="Ingredientes" value="Pimiento" />Pimiento </br>
+	<input type="checkbox" name="Ingredientes" value="Cebolla" />Cebolla </br>
+</div>
+<div id="tam">
+	<label class="centro" for="tamanyo">Tamaño</label> </br>
+	<input id="tamanyo" type="radio" name="Tamanyo" value="Pequeña" />Pequeña </br>
+	<input type="radio" name="Tamanyo" value="Mediana" />Mediana </br>
+	<input type="radio" name="Tamanyo" value="Grande" />Grande </br>
+</div>
+<div id="fop">
+	<label class="centro" for="fp">Forma de pago</label> </br> 
+	<select class="centro" id="fp" name="FormaPago">
+		<option value="vis">VISA</option>
+		<option value="che">Cheque</option>
+		<option value="con">Contado</option>
+		<option value="met">Metálico</option>
+	</select> 
+</div>
+<div class="txta">
+	<label class="centro" for="instruc">Instrucciones especiales</label>  
+	<textarea id="instruc" name="InstrucEspec" rows="5" cols="60"></textarea> 
+</div> 
+<div class="centro">
+	<input type="submit" value="Enviar Pedido" />
+	<input type="reset" value="Borrar Formulario" /> 
+</div> 
+ 
+
+
+
+
+</form>
+
+</body>
+</html>
+		

@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<title>Ejer6 Electro</title>
+	<meta charset="utf-8"  />
+</head>
+<body>
+
+<form name="FormEjer5" action="mailto:electro4@gmail.com" method="POST" enctype="text/plain">
+  <table border="1" cellspacing="2" cellpadding="2">
+<thead>
+<tr>
+<th colspan="4" align="center" >ELECTRO 4 - VENTA DE ELECTRODOMESTICOS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><img src="./imagenes/tele.jpeg" width="127" height="100" alt="Televisor"/>
+<br />PVP: 550€<br />
+<input type="checkbox" name="CompraTelevisor" value="ON" />   
+</td>
+<td align="center"><img src="./imagenes/cadena.jpeg" width="127" height="100" alt="Cadena Musical"/>
+<br />PVP: 300€<br />
+<input type="checkbox" name="CompraCadena" value="ON" />  
+</td>
+<td align="center"><img src="./imagenes/frigorifico.jpeg" width="127" height="100" alt="Frigorifico"/>
+<br />PVP: 450€<br />
+<input type="checkbox" name="CompraFrigo" value="ON" />  </td>
+<td align="center"><img src="./imagenes/vitro.jpeg" width="127" height="100" alt="Vitroceramica"/>
+<br />PVP: 400€<br />
+<input type="checkbox" name="CompraVitro" value="ON" />  
+</td>
+</tr>
+<tr>
+    <td colspan="2" align="center" ><b>Forma de pago</b></td>
+    <td colspan="2" align="center" ><b>Forma de entrega</b></td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+    <select name="FormaPago">
+    <option>VISA</option>
+    <option>contado</option>
+    <option>cheque</option>
+    </select>
+</td>
+<td colspan="2" align="center">
+<input type="radio" name="FormaEntrega" value="C" />Lo recoge el cliente<br />
+<input type="radio" name="FormaEntrega" value="D" checked="checked"/>Entrega a domicilio<br />    
+</td>
+</tr>
+<tr>
+    <td colspan="4" align="center" <b>Características especiales de la entrega:</b></td>
+</tr>
+<tr>
+<td colspan="4" align="center">
+<textarea name="CaractEspeciales" rows="4" cols="50">
+</textarea>    
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" ><b>Datos cliente</b></td>
+<td colspan="2" ></td>
+</tr>
+<tr>
+    <td>
+    Nombr /e:<br />
+    Apellido:<br />
+    D.N.I.:<br />
+    Teléfono:<br />     
+    </td>
+    <td >
+    <input type="text" name="NomCli" value="" size="15" /><br />
+    <input type="text" name="ApelCli" value="" size="15" /><br />
+    <input type="text" name="DNICli" value="" size="15"/><br />
+    <input type="text" name="TelCli" value="" size="15" /><br />     
+    </td>
+    <td colspan="2" align="center" >
+    <input type="submit" value="Enviar Pedido" /> <br />
+    <input type="reset" value="Borrar Formulario" />
+    </td>  
+</tr>
+</tbody>
+</table>
+
+  </form>
+
+</body>
+</html>
+		

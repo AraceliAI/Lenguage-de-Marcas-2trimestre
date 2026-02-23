@@ -1,0 +1,106 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<!-- @(#) $Id$ -->
+<head>
+	<title>submenu horizontal</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+	<meta name="Generator" content="Dev-PHP 2.4.0" />
+	<meta name="Keywords" content="your,keywords,here" />
+	<meta name="Description" content="." />
+
+	<meta http-equiv="pragma" content="no-cache" />
+	<meta http-equiv="cache-control" content="no-cache" />
+
+	<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+	<link rel="stylesheet" type="text/css" href="stdStyle.css" />
+
+ 
+<style>
+
+/* SIN EL DOCTYPE DE TIPO STRICT.DTD NO FUNCIONA CON EL EXPLORER*/
+*{
+	padding:0;
+	margin:0;
+}
+#menu {
+  
+  width:500px;  
+  display: block;	
+}
+
+
+#menu li  {	
+  
+  list-style: none;
+  position: relative; /*para posicionar despues los ul de los submenus*/
+  border:1px solid #000000;  
+  background-color:#dddddd;   
+  background-image:url('verMenuImages.png'); 
+  background-position: 2% 0%;
+  background-repeat: no-repeat;	  
+  display: inline;
+}
+
+#menu  ul { 
+  width:150px;
+  list-style: none;
+  display: none;
+  position: absolute;
+  top: 20px;
+  left: 5px;
+}
+
+#menu a {
+	
+  padding-left:10px;  
+  padding-top:10px;  
+  padding-bottom:10px;
+  text-decoration: none; /*fuera subrrallado*/
+  font-weight: bold;
+  font-family:Arial, Helvetica, sans-serif;
+  font-size:12px;  
+  color:white;  
+}
+
+#menu li:hover{
+ 	background-image:url('verMenuImages.png'); 
+  	background-position: 0% 50%;
+  	background-repeat: no-repeat; 
+}
+
+#menu li:hover ul, #menu li li
+{
+  display: block;
+}
+
+</style>
+</head>
+<body>
+<ul id="menu">
+	<li><a>OPCION 1</a>
+		<ul>
+			<li><a href="#">PRIMERA OPCION</a></li>
+			<li><a href="#">SEGUNDA OPCION</a></li>
+            <li><a href="#">TERCERA</a></li>
+		</ul>
+    </li>
+	<li><a>OPCION 2 </a>
+		<ul>
+			<li><a href="#">2 PRIMERA</a></li>
+			<li><a href="#">2 SEGUNDA</a></li>
+		</ul>
+      </li>      
+ 	<li><a>OPCION 3</a>	
+    </li>
+	<li><a>OPCION 4</a>
+		<ul>
+			<li><a href="#">4 PRIMERA</a></li>
+			<li><a href="#">4 SEGUNDA</a></li>
+            <li><a href="#">4 TERCERA</a></li>
+		</ul>
+    </li>
+     
+</ul>
+</body>
+</html>
+		

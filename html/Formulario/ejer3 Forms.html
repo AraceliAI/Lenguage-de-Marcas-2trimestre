@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>ejer formularios 3</title>
+	<meta charset="utf-8"  />
+</head>
+<body>
+	<form method="post" action="#">
+		<fieldset>
+			<legend> datos personales </legend>
+				<label for="prov">Provincia</label><br/>
+				<select id="prov" name="provincia">
+					<option value="opcion 1" selected="selected">-selecciona-</option>
+					<option value="ALC">Alicante</option>
+					<option value="VAL">Valencia</option>
+					<option value="CST">Castellón</option>
+				</select><br/><br/>
+				<label for="fecNac">Fecha de nacimiento</label><br/>
+				<input type="text" maxlength="2" name="dia" id="fecNac" size="2"/> de 
+				<select id="fechaN" name="fecNac">
+					<option value="enero">Enero</option>
+					<option value="febrero">Febrero</option>
+					<option value="marzo">Marzo</option>
+					<option value="abril">Abril</option>
+					<option value="mayo">Mayo</option>
+					<option value="junio">Junio</option>
+					<option value="julio">Julio</option>
+					<option value="agosto">Agosto</option>
+					<option value="septiembre">Septiembre</option>
+					<option value="octubre">Octubre</option>
+					<option value="noviembre">Noviembre</option>
+					<option value="diciembre">Diciembre</option>
+				</select> de 
+				<input type="text" maxlength="4" name="año" size="2"/>
+				<br/></br>
+				<label for="temInt">Temas de interés</label><br/>
+				<textarea id="temInt" name="interes" cols="20" rows="4"></textarea>
+				<br/><br/>
+				<input type="submit" name="enviar" value="Enviar" />
+				<input type="reset" name="borrar" value="Borrar datos"/>
+		</fieldset>
+	</form>
+</body>
+</html>

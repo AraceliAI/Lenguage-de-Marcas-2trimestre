@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<title>Ejer5 Pizza</title>
+	<meta charset="utf-8"  />
+</head>
+<body>
+<form name="FormPizza" action="mailto:telepizza@gmail.com" method="POST" enctype="text/plain">
+
+<table border="1" cellspacing="4" cellpadding="4" >
+<thead>
+<tr>
+    <th colspan="3" ><i><b>- Pedido de pizza -</b></i></th>
+
+</tr>
+</thead>
+<tbody>
+
+<tr>
+    <td align="center"><b>Nombre</b></td>
+    <td colspan="2"><input type="text" name="Nombre" value="" size="40" /></td>
+</tr>
+<tr>
+<td  align="center"><b>Dirección</b></td>
+<td colspan="2" ><input type="text" name="Direccion" value="" size="40" /></td>
+</tr>
+<tr>
+<td  align="center"><b>Ingredientes</b></td>
+<td  align="center"><b>Tamaño</b></font></td>
+<td  align="center"><b>Forma de pago</b></td>
+</tr>
+<tr>
+<td>
+<input type="checkbox" name="Ingredientes" value="Queso" />Queso<BR>
+<input type="checkbox" name="Ingredientes" value="Pimiento" />Pimiento<BR>
+<input type="checkbox" name="Ingredientes" value="Cebolla" />Cebolla<BR>
+</td>
+<td>
+<input type="radio" name="Tamanyo" value="Pequeña" />Pequeña<BR>
+<input type="radio" name="Tamanyo" value="Mediana" />Mediana<BR>
+<input type="radio" name="Tamanyo" value="Grande" />Grande<BR>
+</td>
+<td align="center"><select name="FormaPago">
+<option value="vis">VISA</option>
+<option value="che">Cheque</option>
+<option value="con">Contado</option>
+<option value="met">Metálico</option>
+</select></td>
+</tr>
+<tr>
+    <td  colspan="3" align="center"><b>Instrucciones especiales</b></td> 
+</tr>
+<tr>
+</tr>
+<tr>
+    <td colspan="3" align="center"><textarea name="InstrucEspec" rows="5" cols="60">
+</textarea></td> 
+</tr>
+<tr>
+    <td colspan="3" align="center"><input type="submit" value="Enviar Pedido" />
+<input type="reset" value="Borrar Formulario" /></td> 
+</tr>
+
+</tbody>
+</table>
+
+</form>
+
+</body>
+</html>
+		

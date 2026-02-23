@@ -1,0 +1,77 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en"><head>
+
+  <meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+  <title>Dibujando una casa con CSS</title>
+  <style type="text/css">
+  *{
+	padding:0;
+	margin:0;
+  }
+   div{ 
+      border: solid black 4px;
+    }
+   .casa{ 
+		height: 150px; width: 200px;
+		background-color: grey;
+		position: relative;
+		margin:auto;
+		margin-top: 250px;
+		
+    }
+   .tejado{ 
+	  height: 30px; width: 220px;
+      background-color: red;
+	  position: absolute;
+      top: -42px; 
+	  left: -14px;
+    }
+	.puerta{
+		 height: 50px; width: 50px;
+		 background-color: brown;
+		 text-align:center;
+		 position: absolute;
+		 bottom: 0px; 
+		 left: 71px;
+	}
+	.puerta_abierta{
+		 height: 50px; width: 50px;
+		 background-color: white;
+		 text-align:center;
+		 position: absolute;
+		 top: -4px; 
+		 left:-4px;
+		 visibility: hidden;
+	}
+	.puerta:hover .puerta_abierta{
+		visibility:visible;
+	}
+	.ventana{
+		 height: 30px; width: 30px;
+		 background-color: blue;
+		 position: absolute;
+		 bottom: 75px; 
+		 left: 24px;
+	}
+	.ventana2{
+		 height: 30px; width: 30px;
+		 background-color: blue;
+		 position: absolute;
+		 bottom: 75px; 
+		 right: 24px;
+	}
+  </style> 
+  </head>
+	<body>
+		<div class="casa">
+			<div class="tejado"> </div>
+			<div class="puerta">
+				<h1>0</h1>
+				<div class="puerta_abierta"></div>
+			</div>
+			
+			<div class="ventana"></div>
+			<div class="ventana2"></div>
+		</div>
+   </body>
+   </html>

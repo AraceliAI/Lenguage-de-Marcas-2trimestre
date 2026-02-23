@@ -1,0 +1,92 @@
+*{
+	margin:0;
+	padding:0;
+} 
+
+body {
+	color: white; 
+	background-color:#888;
+}
+h1{
+	font-size:3em;
+	text-align:center;
+	
+}
+#altas h1{
+	position:absolute;
+	top:10px;
+	left:10px;
+		
+}
+
+#bajas h1{
+	position:absolute;
+	bottom:10px;
+	left:10px;
+}
+#modificaciones h1{
+	position:absolute;
+	top:10px;
+	right:10px;
+}
+#listados h1{
+	position:absolute;
+	bottom:10px;
+	right:10px;
+}
+
+a{
+	text-decoration: none;
+	padding:5px 15px 6px 15px;
+}
+
+a:focus, a:hover {
+	background-Color:#888;
+	outline: none; /*quita los bordes del enlace cuando se visita*/
+	color:white;
+}
+
+#menu  li{
+		display: inline;
+		list-style-type: none; /*quita viñetas*/	
+}
+
+#menu{
+	text-align: center;
+	color:black;
+	background-color: #FFEE00;
+	border-bottom: 3px solid #000;
+	border-top: 3px solid #000;
+	padding: 5px;
+}
+
+#altas #menu #opcion1 a, #bajas #menu #opcion2 a,
+ #modificaciones #menu #opcion3 a, #listados #menu #opcion4 a{
+		
+		background-color: #00FF00;
+		color:white;
+		border: 3px solid #000;
+}
+
+#marco{
+	border:2px solid #EEE;
+	Width:600px;
+	height:300px;
+	margin:auto;
+	position:relative;
+}
+
+#img{
+	border:2px solid #EEE;
+	Width:350px;
+	height:150px;
+	position:absolute
+}
+
+
+
+
+
+
+
+
